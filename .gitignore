@@ -1,0 +1,7 @@
+# Secrets
+.env
+.env.*
+*.p8
+
+# Build
+node_modules/
